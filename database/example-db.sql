@@ -1,0 +1,1 @@
+-- This is only for sample DB don't use it for anything !! 🙏
